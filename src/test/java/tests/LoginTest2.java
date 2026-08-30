@@ -42,4 +42,18 @@ public class LoginTest2 extends BaseTest{
 			test.info("all test are complted...");
 			
 		  }
+	@Test
+	 public void loginTest4() {
+			test.info("navigate to  login page");
+			page.navigate("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
+			
+			LoginPage loginpage= new LoginPage(page);
+			HomePage homepage= new HomePage(page);
+			test.info("Adding username & password");
+			loginpage.login("Admin", "admin1");
+			test.info("click on the time link ");
+			homepage.clickTimeLink();
+			test.info("all test are complted...");
+			
+		  }
 }
